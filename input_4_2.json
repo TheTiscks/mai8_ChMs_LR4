@@ -1,0 +1,13 @@
+{
+  "title": "Вариант 1",
+  "a": 1,
+  "b": 2,
+  "h": 0.1,
+  "A": "x",
+  "B": 2,
+  "C": "-x",
+  "D": 0,
+  "left": {"alpha": 0, "beta": 1, "gamma": 0},
+  "right": {"alpha": 1.5, "beta": 1, "gamma": "exp(2)"},
+  "exact": "exp(x)/x"
+}
